@@ -336,3 +336,148 @@ body {
     height: 220px;
   }
 }
+
+/* ===== Quiz ===== */
+.quiz-section {
+  padding-bottom: 80px;
+}
+
+.quiz-progress {
+  margin-bottom: 32px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #1e222b;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #22c55e;
+  width: 0%;
+  transition: width 0.35s ease;
+  border-radius: 10px;
+}
+
+.progress-text {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.quiz-card {
+  background: #161a22;
+  border: 1px solid #1e222b;
+  border-radius: 18px;
+  padding: 36px 32px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.question-text {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 28px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.answer-btn {
+  background: #1e222b;
+  border: 1px solid #2d3340;
+  color: #e8eaed;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.answer-btn:hover:not(:disabled) {
+  border-color: #22c55e;
+  background: #1a2332;
+}
+
+.answer-btn.correct {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: #22c55e;
+  color: #22c55e;
+}
+
+.answer-btn.wrong {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+.answer-btn:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+
+.feedback {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #1e222b;
+  text-align: center;
+}
+
+.feedback p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+}
+
+.feedback .correct-text {
+  color: #22c55e;
+}
+
+.feedback .wrong-text {
+  color: #f87171;
+}
+
+/* Résultat final */
+.quiz-result {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.result-card {
+  background: #161a22;
+  border: 1px solid #1e222b;
+  border-radius: 18px;
+  padding: 48px 36px;
+  text-align: center;
+}
+
+.result-emoji {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+}
+
+.result-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.result-score {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.result-message {
+  color: #9ca3af;
+  margin-bottom: 28px;
+}
