@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Arbitre Débutant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">Arbitre Débutant</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="signaux.html" class="nav-link">Signaux</a>
+        <a href="quiz.html" class="nav-link active">Quiz</a>
+        <a href="situations.html" class="nav-link">Situations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Quiz des Règles</h1>
+        <p class="page-subtitle">Teste tes connaissances de base sur les Lois du Jeu.</p>
+      </div>
+    </section>
+
+    <section class="quiz-section">
+      <div class="container">
+
+        <!-- Barre de progression -->
+        <div class="quiz-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="progress-text">
+            Question <span id="current-question">1</span> / <span id="total-questions">8</span>
+          </div>
+        </div>
+
+        <!-- Zone de la question -->
+        <div class="quiz-card" id="quiz-card">
+          <h2 class="question-text" id="question-text">Chargement...</h2>
+          
+          <div class="answers" id="answers">
+            <!-- Les réponses seront générées en JS -->
+          </div>
+
+          <div class="feedback" id="feedback" hidden>
+            <p id="feedback-text"></p>
+            <button class="btn btn-primary" id="next-btn">Question suivante</button>
+          </div>
+        </div>
+
+        <!-- Écran de fin -->
+        <div class="quiz-result" id="quiz-result" hidden>
+          <div class="result-card">
+            <div class="result-emoji" id="result-emoji">🏆</div>
+            <h2>Quiz terminé !</h2>
+            <p class="result-score">Tu as obtenu <span id="score">0</span> / <span id="max-score">8</span></p>
+            <p class="result-message" id="result-message"></p>
+            <button class="btn btn-primary" id="restart-btn">Recommencer le quiz</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Arbitre Débutant — Apprends l’arbitrage simplement</p>
+    </div>
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
