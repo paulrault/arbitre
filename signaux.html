@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signaux de l'arbitre — Arbitre Débutant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header (identique à l'accueil) -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">Arbitre Débutant</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="signaux.html" class="nav-link active">Signaux</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="situations.html" class="nav-link">Situations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Titre de la page -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Les Signaux de l’Arbitre</h1>
+        <p class="page-subtitle">
+          Clique sur une carte pour la retourner et découvrir la signification du geste.
+        </p>
+      </div>
+    </section>
+
+    <!-- Grille des signaux -->
+    <section class="signals-section">
+      <div class="container">
+        <div class="signals-grid" id="signals-grid">
+
+          <!-- Carte 1 -->
+          <div class="signal-card" data-signal="avantage">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">✋</div>
+                <h3>Avantage</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Avantage</h3>
+                <p>L’arbitre lève les deux bras horizontalement pour indiquer qu’il laisse l’avantage à l’équipe qui a subi la faute.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 2 -->
+          <div class="signal-card" data-signal="coup-franc-direct">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">👉</div>
+                <h3>Coup franc direct</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Coup franc direct</h3>
+                <p>Le bras est tendu horizontalement dans la direction du jeu. Le coup franc peut être tiré directement au but.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 3 -->
+          <div class="signal-card" data-signal="coup-franc-indirect">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">☝️</div>
+                <h3>Coup franc indirect</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Coup franc indirect</h3>
+                <p>Le bras est levé verticalement au-dessus de la tête. Le ballon doit toucher un autre joueur avant qu’un but puisse être marqué.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 4 -->
+          <div class="signal-card" data-signal="carton-jaune">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">🟨</div>
+                <h3>Carton jaune</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Carton jaune</h3>
+                <p>L’arbitre montre le carton jaune au joueur concerné. Avertissement officiel.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 5 -->
+          <div class="signal-card" data-signal="carton-rouge">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">🟥</div>
+                <h3>Carton rouge</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Carton rouge</h3>
+                <p>Exclusion définitive du joueur. L’arbitre montre le carton rouge.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 6 -->
+          <div class="signal-card" data-signal="penalty">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">🎯</div>
+                <h3>Penalty</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Penalty</h3>
+                <p>L’arbitre pointe clairement le point de penalty avec le bras tendu.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 7 -->
+          <div class="signal-card" data-signal="hors-jeu">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">🚩</div>
+                <h3>Hors-jeu</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Hors-jeu</h3>
+                <p>L’arbitre assistant lève son drapeau. L’arbitre central confirme souvent avec le bras levé.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte 8 -->
+          <div class="signal-card" data-signal="remplacement">
+            <div class="signal-card-inner">
+              <div class="signal-front">
+                <div class="signal-emoji">🔄</div>
+                <h3>Remplacement</h3>
+                <span class="signal-hint">Clique pour retourner</span>
+              </div>
+              <div class="signal-back">
+                <h3>Remplacement</h3>
+                <p>L’arbitre fait un mouvement circulaire avec les avant-bras pour indiquer un changement de joueur.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Arbitre Débutant — Apprends l’arbitrage simplement</p>
+    </div>
+  </footer>
+
+  <script src="js/signaux.js"></script>
+</body>
+</html>
