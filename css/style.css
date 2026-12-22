@@ -213,3 +213,126 @@ body {
     padding: 60px 0 50px;
   }
 }
+
+/* ===== Page Header ===== */
+.page-header {
+  padding: 60px 0 40px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.page-subtitle {
+  color: #9ca3af;
+  font-size: 1.05rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ===== Signals Grid ===== */
+.signals-section {
+  padding-bottom: 80px;
+}
+
+.signals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* ===== Signal Card (Flip) ===== */
+.signal-card {
+  background: transparent;
+  height: 240px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.signal-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.signal-card.flipped .signal-card-inner {
+  transform: rotateY(180deg);
+}
+
+.signal-front,
+.signal-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #1e222b;
+}
+
+/* Face avant */
+.signal-front {
+  background: #161a22;
+}
+
+.signal-front:hover {
+  border-color: #22c55e;
+}
+
+.signal-emoji {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.signal-front h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.signal-hint {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* Face arrière */
+.signal-back {
+  background: #1a2332;
+  border-color: #22c55e;
+  transform: rotateY(180deg);
+}
+
+.signal-back h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #22c55e;
+  margin-bottom: 14px;
+}
+
+.signal-back p {
+  font-size: 0.95rem;
+  color: #d1d5db;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .signals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .signal-card {
+    height: 220px;
+  }
+}
