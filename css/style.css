@@ -481,3 +481,17 @@ body {
   color: #9ca3af;
   margin-bottom: 28px;
 }
+
+/* ===== Situations spécifiques ===== */
+.situation-label {
+  display: inline-block;
+  background: rgba(34, 197, 94, 0.12);
+  color: #22c55e;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
