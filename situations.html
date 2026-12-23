@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Situations — Arbitre Débutant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">Arbitre Débutant</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="signaux.html" class="nav-link">Signaux</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="situations.html" class="nav-link active">Situations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Simulateur de Situations</h1>
+        <p class="page-subtitle">Lis la situation et choisis la décision que tu prendrais en tant qu’arbitre.</p>
+      </div>
+    </section>
+
+    <section class="quiz-section">
+      <div class="container">
+
+        <!-- Barre de progression -->
+        <div class="quiz-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="progress-text">
+            Situation <span id="current-question">1</span> / <span id="total-questions">6</span>
+          </div>
+        </div>
+
+        <!-- Zone de la situation -->
+        <div class="quiz-card" id="quiz-card">
+          <div class="situation-label">Situation</div>
+          <h2 class="question-text" id="question-text">Chargement...</h2>
+          
+          <div class="answers" id="answers">
+            <!-- Les réponses seront générées en JS -->
+          </div>
+
+          <div class="feedback" id="feedback" hidden>
+            <p id="feedback-text"></p>
+            <button class="btn btn-primary" id="next-btn">Situation suivante</button>
+          </div>
+        </div>
+
+        <!-- Écran de fin -->
+        <div class="quiz-result" id="quiz-result" hidden>
+          <div class="result-card">
+            <div class="result-emoji" id="result-emoji">🎯</div>
+            <h2>Entraînement terminé !</h2>
+            <p class="result-score">Tu as bien géré <span id="score">0</span> / <span id="max-score">6</span> situations</p>
+            <p class="result-message" id="result-message"></p>
+            <button class="btn btn-primary" id="restart-btn">Recommencer</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Arbitre Débutant — Apprends l’arbitrage simplement</p>
+    </div>
+  </footer>
+
+  <script src="js/situations.js"></script>
+</body>
+</html>
