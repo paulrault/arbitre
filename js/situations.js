@@ -126,7 +126,14 @@ function selectAnswer(index) {
       btn.classList.add('wrong');
     }
   });
-
+// Anime l'apparition des réponses
+gsap.from(".answer-btn", {
+  x: 30,
+  opacity: 0,
+  duration: 0.45,
+  stagger: 0.08,
+  ease: "power2.out"
+});
   if (index === q.correct) {
     score++;
     feedbackText.innerHTML = `<span class="correct-text">✓ Bonne décision !</span><br>${q.explanation}`;
